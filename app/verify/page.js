@@ -3,7 +3,6 @@ import { ArrowRight, Phone, ShieldCheck, Award, FileCheck, Check } from 'lucide-
 import { company } from '@/lib/site';
 import PageHead from '@/components/PageHead';
 import VerificationPortal from '@/components/VerificationPortal';
-import AttachedCertificates from '@/components/AttachedCertificates';
 import EnquiryForm from '@/components/EnquiryForm';
 
 export const metadata = {
@@ -32,9 +31,6 @@ export default function VerifyPage() {
       <section className="section" id="portal" style={{ paddingTop: 32, paddingBottom: 24 }}>
         <div className="container">
           <VerificationPortal />
-          <div style={{ marginTop: 40 }}>
-            <AttachedCertificates />
-          </div>
         </div>
       </section>
 
@@ -66,12 +62,11 @@ export default function VerifyPage() {
               <span className="icon-badge sm"><Award /></span>
               <h3 style={{ marginTop: 12 }}>2). Certificate Verification</h3>
               <p>
-                Validate compliance registrations, including our ISO/IEC 27001:2022 ISMS certificate (No. 25-07-21158235)
-                and GMP certificate (No. 25-07-21158238) by Anglia Compliance Group UK, plus Academy student diplomas.
+                Validate official Eaglesight corporate registrations (CIN: {company.cin}) with the Ministry of Corporate Affairs, and authenticate Cyber Academy investigator credentials.
               </p>
               <ul className="ticks" style={{ marginTop: 16, fontSize: 14 }}>
-                <li><Check /> ISO 27001 &amp; GMP certification records</li>
-                <li><Check /> Direct PDF certificate downloads</li>
+                <li><Check /> Ministry of Corporate Affairs registration</li>?
+                <li><Check /> ISO 27001 security standards compliance</li>
                 <li><Check /> Cyber Academy alumni authentication</li>
               </ul>
             </div>

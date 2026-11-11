@@ -70,7 +70,7 @@ export default function Footer() {
                 investigation support from Pollachi, Coimbatore — for clients across India.
               </p>
               <div className="footer-badges">
-                <span><BadgeCheck /> {company.iso} · Cert {company.isoCertNo}</span>
+                <span><BadgeCheck /> CIN: {company.cin}</span>
                 <span><Clock /> 24/7 incident helpline</span>
               </div>
             </div>

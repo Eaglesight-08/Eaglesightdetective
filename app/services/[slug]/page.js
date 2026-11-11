@@ -6,14 +6,13 @@ import { company, services, workflow } from '@/lib/site';
 import PageHead from '@/components/PageHead';
 import ServiceIcon from '@/components/ServiceIcon';
 import EnquiryForm from '@/components/EnquiryForm';
-import AttachedCertificates from '@/components/AttachedCertificates';
 
 const images = {
   'cyber-security': '/images/command_center.jpg',
   'digital-forensics': '/images/forensics_lab.jpg',
   'investigation-support': '/images/command_center.jpg',
   'training-consulting': '/images/cyber_academy.jpg',
-  'verification-services': '/images/certificate_iso27001.jpg',
+  'verification-services': '/images/forensics_lab.jpg',
 };
 
 const whoFor = {
@@ -87,14 +86,6 @@ export default async function ServiceDetailPage({ params }) {
           </div>
         </div>
       </section>
-
-      {s.id === 'verification-services' && (
-        <section className="section" style={{ paddingTop: 10, paddingBottom: 30 }}>
-          <div className="container">
-            <AttachedCertificates />
-          </div>
-        </section>
-      )}
 
       <section className="section ivory">
         <div className="container">

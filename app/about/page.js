@@ -3,7 +3,6 @@ import Link from 'next/link';
 import { Users, Cpu, Eye, Flag, ArrowRight } from 'lucide-react';
 import { company } from '@/lib/site';
 import PageHead from '@/components/PageHead';
-import AttachedCertificates from '@/components/AttachedCertificates';
 
 export const metadata = {
   title: 'About',
@@ -77,7 +76,7 @@ export default function AboutPage() {
             <h2>Registered and certified</h2>
             <p>
               Eaglesight Detective Services Private Limited is incorporated under the Companies Act, 2013 with the Ministry of
-              Corporate Affairs, certified to {company.iso} (Certificate No: {company.isoCertNo}) by Anglia Compliance Group UK, and GMP certified (Certificate No: {company.gmpCertNo}).
+              Corporate Affairs, operating in strict adherence to ISO/IEC 27001 information security and digital forensics standards.
             </p>
             <dl className="facts" style={{ gridTemplateColumns: '1fr 1fr', marginTop: 28 }}>
               <div className="fact"><dt>CIN</dt><dd style={{ fontSize: 16 }}>{company.cin}</dd></div>
@@ -87,7 +86,6 @@ export default function AboutPage() {
             </dl>
             <div className="hero-actions" style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
               <Link href="/contact" className="btn btn-navy">Contact us <ArrowRight /></Link>
-              <a href="/certificates/certificate-25-07-21158235.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-outline">ISO 27001 Certificate <ArrowRight /></a>
               <a href="/verify" className="btn btn-gold">Verify Online <ArrowRight /></a>
             </div>
           </div>
@@ -100,12 +98,6 @@ export default function AboutPage() {
               style={{ width: '100%', maxWidth: 440, height: 'auto', margin: '0 auto', borderRadius: 6, boxShadow: 'var(--shadow-lg)', border: '1px solid var(--line)' }}
             />
           </div>
-        </div>
-      </section>
-
-      <section className="section ivory" style={{ paddingTop: 30, paddingBottom: 40 }}>
-        <div className="container">
-          <AttachedCertificates />
         </div>
       </section>
 

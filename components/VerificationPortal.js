@@ -8,7 +8,6 @@ import {
   ExternalLink, Download, QrCode, Copy, Check, FileText, Lock, Building, UserCheck, Eye
 } from 'lucide-react';
 import { company } from '@/lib/site';
-import AttachedCertificates from './AttachedCertificates';
 
 const sampleMembers = {
   'ESD-2026-001': {
@@ -47,38 +46,6 @@ const sampleMembers = {
 };
 
 const sampleCertificates = {
-  '25-07-21158235': {
-    certNo: '25-07-21158235',
-    title: 'ISO/IEC 27001:2022',
-    subtitle: 'Information Security Management System (ISMS)',
-    issuedTo: 'EAGLESIGHT DETECTIVE SERVICES PRIVATE LIMITED',
-    address: '2/257-C, Eippan Nagar, Chinnampalayam, Pollachi, Coimbatore, Tamil Nadu, 642001',
-    issuingBody: 'Anglia Compliance Group, UK (Member of ACG)',
-    issueDate: '25/10/2026',
-    validUntil: '24/10/2029',
-    surveillance: '1st on/before 24/10/2027 · 2nd on/before 24/10/2028',
-    status: 'ACTIVE & FULLY COMPLIANT',
-    scope: 'Cyber Security Consultancy Services, Information Security Risk Assessment, VAPT, Security Audit, Digital Forensics & Cybercrime Investigation Support, ISMS Consultancy and Threat Monitoring Advisory.',
-    pdfUrl: '/certificates/certificate-25-07-21158235.pdf',
-    verifyUrl: 'https://www.angliacompliance.uk/verify-certificate',
-    previewImage: '/images/certificate_iso27001.jpg',
-  },
-  '25-07-21158238': {
-    certNo: '25-07-21158238',
-    title: 'GMP (Goods Manufacturing Practice)',
-    subtitle: 'Information Security & Digital Forensics for GMP-Regulated Environments',
-    issuedTo: 'EAGLESIGHT DETECTIVE SERVICES PRIVATE LIMITED',
-    address: '2/257-C, Eippan Nagar, Chinnampalayam, Pollachi, Coimbatore, Tamil Nadu, 642001',
-    issuingBody: 'Anglia Compliance Group, UK (Member of ACG)',
-    issueDate: '25/10/2026',
-    validUntil: '24/10/2029',
-    surveillance: '1st on/before 24/10/2027 · 2nd on/before 24/10/2028',
-    status: 'ACTIVE & FULLY COMPLIANT',
-    scope: 'Provision of Information Security, Cyber Security Consultancy, and Digital Forensics Services for GMP-Regulated Manufacturing Environments; CSV, ICS/SCADA Security, Data Integrity Auditing, VAPT and ISMS Advisory.',
-    pdfUrl: '/certificates/certificate-25-07-21158238.pdf',
-    verifyUrl: 'https://www.angliacompliance.uk/verify-certificate',
-    previewImage: '/images/certificate_gmp.jpg',
-  },
   'CCD-2026-101': {
     certNo: 'CCD-2026-101',
     title: 'Certified Cyber Detective (CCD)',
@@ -90,9 +57,18 @@ const sampleCertificates = {
     validUntil: 'Permanent Credential',
     status: 'VERIFIED CREDENTIAL',
     scope: 'Certified in Cyber Crime Law, Section 65B Certification, OSINT Profiling, Dark Web Intelligence, Live Memory Acquisition & Mobile Forensics.',
-    pdfUrl: '#',
-    verifyUrl: '#',
-    previewImage: '/images/cyber_academy.jpg',
+  },
+  'MCA-CIN-2026': {
+    certNo: company.cin,
+    title: 'Certificate of Incorporation',
+    subtitle: 'Ministry of Corporate Affairs, Government of India',
+    issuedTo: 'EAGLESIGHT DETECTIVE SERVICES PRIVATE LIMITED',
+    address: '2/257-C, Eippan Nagar, Chinnampalayam, Pollachi, Coimbatore, Tamil Nadu, 642001',
+    issuingBody: 'Ministry of Corporate Affairs (MCA), Govt. of India',
+    issueDate: 'Incorporated under Companies Act, 2013',
+    validUntil: 'Active & In Good Standing',
+    status: 'ACTIVE & REGISTERED',
+    scope: 'Cyber Security Consultancy Services, Information Security Risk Assessment, VAPT, Security Audit, Digital Forensics & Cybercrime Investigation Support.',
   },
 };
 
@@ -131,8 +107,8 @@ export default function VerificationPortal({ initialTab = 'membership' }) {
   const [memberError, setMemberError] = useState('');
 
   // Tab 2 state
-  const [certQuery, setCertQuery] = useState('25-07-21158235');
-  const [certResult, setCertResult] = useState(sampleCertificates['25-07-21158235']);
+  const [certQuery, setCertQuery] = useState('CCD-2026-101');
+  const [certResult, setCertResult] = useState(sampleCertificates['CCD-2026-101']);
   const [certError, setCertError] = useState('');
 
   // Tab 3 state
@@ -228,8 +204,7 @@ export default function VerificationPortal({ initialTab = 'membership' }) {
         validUntil: 'Permanent / Current',
         status: 'VERIFIED REGISTRATION',
         scope: 'Professional Cybersecurity, Digital Forensics, or Compliance validation credential.',
-        pdfUrl: '#',
-        verifyUrl: 'https://www.angliacompliance.uk/verify-certificate',
+        
       });
     }
   };
@@ -521,7 +496,7 @@ export default function VerificationPortal({ initialTab = 'membership' }) {
             <span className="eyebrow">Service 02</span>
             <h3>Certificate Verification</h3>
             <p>
-              Verify official Eaglesight corporate registrations (ISO/IEC 27001:2022 and GMP) or validate Cyber Academy
+              Verify official Eaglesight corporate registrations (Ministry of Corporate Affairs CIN) or validate Cyber Academy
               professional credentials against our central registry.
             </p>
           </div>
@@ -531,7 +506,7 @@ export default function VerificationPortal({ initialTab = 'membership' }) {
               <Search className="search-icon" />
               <input
                 type="text"
-                placeholder="Enter Certificate Number (e.g. 25-07-21158235, 25-07-21158238, CCD-2026-101)"
+                placeholder="Enter Credential Number (e.g. CCD-2026-101, MCA-CIN-2026)"
                 value={certQuery}
                 onChange={(e) => setCertQuery(e.target.value)}
                 className="verify-input"
@@ -542,39 +517,28 @@ export default function VerificationPortal({ initialTab = 'membership' }) {
 
           {/* Quick pick chips */}
           <div className="verify-chips">
-            <span className="chips-label">Official certificates:</span>
+            <span className="chips-label">Registered credentials:</span>
             <button
               type="button"
               className="chip-btn gold"
-              onClick={() => {
-                setCertQuery('25-07-21158235');
-                setCertResult(sampleCertificates['25-07-21158235']);
-                setCertError('');
-              }}
-            >
-              ★ 25-07-21158235 (ISO 27001:2022)
-            </button>
-            <button
-              type="button"
-              className="chip-btn gold"
-              onClick={() => {
-                setCertQuery('25-07-21158238');
-                setCertResult(sampleCertificates['25-07-21158238']);
-                setCertError('');
-              }}
-            >
-              ★ 25-07-21158238 (GMP Certification)
-            </button>
-            <button
-              type="button"
-              className="chip-btn"
               onClick={() => {
                 setCertQuery('CCD-2026-101');
                 setCertResult(sampleCertificates['CCD-2026-101']);
                 setCertError('');
               }}
             >
-              CCD-2026-101 (Academy)
+              ★ CCD-2026-101 (Cyber Academy)
+            </button>
+            <button
+              type="button"
+              className="chip-btn"
+              onClick={() => {
+                setCertQuery('MCA-CIN-2026');
+                setCertResult(sampleCertificates['MCA-CIN-2026']);
+                setCertError('');
+              }}
+            >
+              MCA Corporate Registry (CIN)
             </button>
           </div>
 
@@ -637,69 +601,18 @@ export default function VerificationPortal({ initialTab = 'membership' }) {
                       </div>
                     </dl>
 
-                    <div className="cert-actions">
-                      {certResult.pdfUrl && certResult.pdfUrl !== '#' && (
-                        <>
-                          <a
-                            href={certResult.pdfUrl}
-                            download
-                            className="btn btn-navy"
-                          >
-                            <Download size={16} /> Download Attached PDF
-                          </a>
-                          <a
-                            href={certResult.pdfUrl}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="btn btn-outline"
-                          >
-                            <Eye size={16} /> Open PDF Viewer
-                          </a>
-                        </>
-                      )}
-                      {certResult.verifyUrl && certResult.verifyUrl !== '#' && (
-                        <a
-                          href={certResult.verifyUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="btn btn-outline"
-                        >
-                          <ExternalLink size={16} /> Verify on Anglia Compliance UK
-                        </a>
-                      )}
-                    </div>
                   </div>
-
-                  {certResult.previewImage && (
-                    <div className="cert-preview-col">
-                      <div className="cert-thumb-frame">
-                        <Image
-                          src={certResult.previewImage}
-                          alt={certResult.title}
-                          width={400}
-                          height={560}
-                          className="cert-thumb-img"
-                        />
-                      </div>
-                      <small className="cert-thumb-caption">
-                        Official Certificate Record · Registry Hash Verified
-                      </small>
-                    </div>
-                  )}
                 </div>
               </div>
             </div>
           )}
 
-          <div style={{ marginTop: 28 }}>
-            <AttachedCertificates showTitle={true} />
-          </div>
+
 
           <div className="verify-footnote">
             <Building size={15} />
             <span>
-              Eaglesight Detective Services Private Limited is assessed and registered under ISO/IEC 27001:2022 (ISMS) and GMP.
-              For third-party regulatory compliance or tender verification, contact our compliance officer.
+              Eaglesight Detective Services Private Limited is incorporated under the Companies Act, 2013 with the Ministry of Corporate Affairs (CIN: {company.cin}).
             </span>
           </div>
         </div>
