@@ -41,6 +41,38 @@ const sampleMembers = {
 export async function GET(request) {
   try {
     const { searchParams } = new URL(request.url);
+    const rawBill = (searchParams.get('bill') || '').trim();
+    if (rawBill) {
+      const bq = rawBill.toUpperCase();
+      const submissions = await readSubmissionsFromMd();
+      const foundBill = submissions.find(
+        (s) =>
+          (s.topic === 'Bill Verification' || s.billNo) &&
+          ((s.billNo && s.billNo.toUpperCase() === bq) ||
+            (s.id && s.id.toUpperCase() === bq))
+      );
+
+      if (foundBill) {
+        return NextResponse.json({
+          success: true,
+          bill: {
+            billNo: foundBill.billNo || foundBill.id,
+            from: foundBill.from || 'Eaglesight Detective Services Private Limited, Pollachi, Coimbatore',
+            to: foundBill.to || foundBill.name || 'Client',
+            service: foundBill.service || foundBill.message || 'Cyber Investigation Service',
+            date: foundBill.billDate || (foundBill.date ? new Date(foundBill.date).toLocaleDateString('en-IN', { day: '2-digit', month: 'long', year: 'numeric' }) : 'Verified'),
+            amount: foundBill.amount || 'Verified',
+            status: foundBill.status === 'Resolved' ? 'PAID & VERIFIED' : 'VERIFIED BILL RECORD',
+          },
+        });
+      }
+
+      return NextResponse.json(
+        { error: `No registered bill found under "${rawBill}".` },
+        { status: 404 }
+      );
+    }
+
     const rawId = (searchParams.get('id') || '').trim();
     if (!rawId) {
       return NextResponse.json({ error: 'ID is required' }, { status: 400 });

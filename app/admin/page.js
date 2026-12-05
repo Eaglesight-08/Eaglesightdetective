@@ -6,7 +6,7 @@ import Link from 'next/link';
 import {
   Lock, Key, ShieldCheck, Eye, EyeOff, LogOut, Download, Copy, Check,
   Search, Filter, Trash2, Edit3, Phone, Mail, MessageSquare, AlertCircle,
-  FileText, Code, Settings, RefreshCw, Plus, Clock, ExternalLink, UserCheck, FileCheck, CheckCircle2
+  FileText, Code, Settings, RefreshCw, Plus, Clock, ExternalLink, UserCheck, FileCheck, CheckCircle2, Receipt
 } from 'lucide-react';
 import {
   getSubmissions,
@@ -50,6 +50,16 @@ export default function AdminPage() {
   const [notesSaved, setNotesSaved] = useState(false);
   const [isEditingModal, setIsEditingModal] = useState(false);
   const [showIdCardView, setShowIdCardView] = useState(false);
+  const [showBillModal, setShowBillModal] = useState(false);
+  const [billSaving, setBillSaving] = useState(false);
+  const [billForm, setBillForm] = useState({
+    billNo: '',
+    from: 'Eaglesight Detective Services Private Limited, Pollachi, Coimbatore',
+    to: '',
+    service: '',
+    billDate: '',
+    amount: '',
+  });
   const [editFormData, setEditFormData] = useState({
     name: '',
     phone: '',
@@ -228,6 +238,52 @@ export default function AdminPage() {
     updateSubmissionStatus(id, modalStatus, modalNotes, isEditingModal ? editFormData : {});
   };
 
+  const handleCreateBill = async (e) => {
+    e.preventDefault();
+    setBillSaving(true);
+    const billNo = (billForm.billNo || `INV-${new Date().getFullYear()}-${Math.floor(1000 + Math.random() * 9000)}`).trim().toUpperCase();
+    const payload = {
+      name: billForm.to.trim(),
+      phone: '',
+      email: '',
+      topic: 'Bill Verification',
+      urgency: 'Normal',
+      message: `Bill ${billNo} | From: ${billForm.from.trim()} | To: ${billForm.to.trim()} | Service: ${billForm.service.trim()} | Date: ${billForm.billDate.trim() || 'Today'} | Amount: ${billForm.amount.trim() || 'Verified'}`,
+      billNo,
+      from: billForm.from.trim(),
+      to: billForm.to.trim(),
+      service: billForm.service.trim(),
+      billDate: billForm.billDate.trim() || new Date().toLocaleDateString('en-IN', { day: '2-digit', month: 'long', year: 'numeric' }),
+      amount: billForm.amount.trim() || 'Verified',
+    };
+    try {
+      const res = await fetch('/api/admin/submissions', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      if (res.ok) {
+        const json = await res.json();
+        if (json.submission) {
+          setSubmissions((prev) => [json.submission, ...prev]);
+        }
+      }
+    } catch (err) {
+      console.warn('Create bill warning:', err);
+    } finally {
+      setBillSaving(false);
+      setShowBillModal(false);
+      setBillForm({
+        billNo: '',
+        from: 'Eaglesight Detective Services Private Limited, Pollachi, Coimbatore',
+        to: '',
+        service: '',
+        billDate: '',
+        amount: '',
+      });
+    }
+  };
+
   // Execute confirmed delete
   const handleConfirmDelete = async () => {
     if (!deleteTarget) return;
@@ -261,7 +317,12 @@ export default function AdminPage() {
     return t.includes('document') || t.includes('certificate') || t.includes('65b');
   };
 
-  const isService = (s) => !isIdCard(s) && !isDocument(s);
+  const isBill = (s) => {
+    const t = (s.topic || '').toLowerCase();
+    return t.includes('bill') || Boolean(s.billNo);
+  };
+
+  const isService = (s) => !isIdCard(s) && !isDocument(s) && !isBill(s);
 
   // Filtered submissions based on active category, status, and search query
   const filtered = submissions.filter((s) => {
@@ -269,6 +330,7 @@ export default function AdminPage() {
     if (activeCategory === 'services' && !isService(s)) return false;
     if (activeCategory === 'id-card' && !isIdCard(s)) return false;
     if (activeCategory === 'documents' && !isDocument(s)) return false;
+    if (activeCategory === 'bills' && !isBill(s)) return false;
 
     // Status filter
     const matchesStatus = statusFilter === 'All' || s.status === statusFilter;
@@ -292,6 +354,7 @@ export default function AdminPage() {
     services: submissions.filter(isService).length,
     idCard: submissions.filter(isIdCard).length,
     documents: submissions.filter(isDocument).length,
+    bills: submissions.filter(isBill).length,
     new: submissions.filter((s) => s.status === 'New').length,
     inProgress: submissions.filter((s) => s.status === 'In Progress').length,
     resolved: submissions.filter((s) => s.status === 'Resolved' || s.status === 'Contacted').length,
@@ -459,6 +522,13 @@ export default function AdminPage() {
           >
             <FileCheck size={16} /> Document Verifications ({counts.documents})
           </button>
+          <button
+            type="button"
+            className={`atab-btn${activeCategory === 'bills' ? ' active' : ''}`}
+            onClick={() => setActiveCategory('bills')}
+          >
+            <Receipt size={16} /> Bill Verifications ({counts.bills})
+          </button>
         </div>
 
         {/* Content Table Area */}
@@ -488,6 +558,14 @@ export default function AdminPage() {
             </div>
 
             <div className="admin-toolbar-actions">
+              <button
+                type="button"
+                onClick={() => setShowBillModal(true)}
+                className="btn btn-gold btn-sm"
+                style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}
+              >
+                <Plus size={14} /> Issue Bill
+              </button>
               <button type="button" onClick={() => downloadMarkdownFile(submissions)} className="btn btn-outline btn-sm">
                 <Download size={14} /> Export .md
               </button>
@@ -936,6 +1014,94 @@ export default function AdminPage() {
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      )}
+
+      {/* ----------------- ISSUE BILL MODAL ----------------- */}
+      {showBillModal && (
+        <div className="admin-modal-backdrop" onClick={() => setShowBillModal(false)}>
+          <div className="admin-modal-card" style={{ maxWidth: 560 }} onClick={(e) => e.stopPropagation()}>
+            <div className="admin-modal-top">
+              <div className="modal-title-wrap">
+                <span className="ref-tag">BILL VERIFICATION</span>
+                <h3>Issue Official Service Bill</h3>
+                <small className="time-sub">Saved bills become searchable on /verify under 4). Bill Verification</small>
+              </div>
+              <button type="button" className="modal-close-btn" onClick={() => setShowBillModal(false)}>✕</button>
+            </div>
+            <form onSubmit={handleCreateBill} className="admin-modal-body">
+              <div className="modal-grid-2">
+                <div>
+                  <label className="modal-label">Bill / Invoice No</label>
+                  <input
+                    type="text"
+                    className="modal-input"
+                    placeholder="e.g. INV-2026-2001 (auto if blank)"
+                    value={billForm.billNo}
+                    onChange={(e) => setBillForm({ ...billForm, billNo: e.target.value })}
+                  />
+                </div>
+                <div>
+                  <label className="modal-label">Date</label>
+                  <input
+                    type="text"
+                    className="modal-input"
+                    placeholder="e.g. 05 December 2026"
+                    value={billForm.billDate}
+                    onChange={(e) => setBillForm({ ...billForm, billDate: e.target.value })}
+                  />
+                </div>
+                <div style={{ gridColumn: '1 / -1' }}>
+                  <label className="modal-label">From (Service Provider)</label>
+                  <input
+                    type="text"
+                    className="modal-input"
+                    value={billForm.from}
+                    onChange={(e) => setBillForm({ ...billForm, from: e.target.value })}
+                    required
+                  />
+                </div>
+                <div style={{ gridColumn: '1 / -1' }}>
+                  <label className="modal-label">To (Client Name / Company)</label>
+                  <input
+                    type="text"
+                    className="modal-input"
+                    placeholder="Client Name or Company"
+                    value={billForm.to}
+                    onChange={(e) => setBillForm({ ...billForm, to: e.target.value })}
+                    required
+                  />
+                </div>
+                <div style={{ gridColumn: '1 / -1' }}>
+                  <label className="modal-label">Service Provided</label>
+                  <input
+                    type="text"
+                    className="modal-input"
+                    placeholder="What service was done?"
+                    value={billForm.service}
+                    onChange={(e) => setBillForm({ ...billForm, service: e.target.value })}
+                    required
+                  />
+                </div>
+                <div>
+                  <label className="modal-label">Amount</label>
+                  <input
+                    type="text"
+                    className="modal-input"
+                    placeholder="e.g. ₹25,000.00"
+                    value={billForm.amount}
+                    onChange={(e) => setBillForm({ ...billForm, amount: e.target.value })}
+                  />
+                </div>
+              </div>
+              <div style={{ marginTop: 18, display: 'flex', justifyContent: 'flex-end', gap: 10 }}>
+                <button type="button" className="btn btn-outline btn-sm" onClick={() => setShowBillModal(false)}>Cancel</button>
+                <button type="submit" className="btn btn-navy btn-sm" disabled={billSaving}>
+                  {billSaving ? 'Saving...' : 'Save & Publish Bill'}
+                </button>
+              </div>
+            </form>
           </div>
         </div>
       )}

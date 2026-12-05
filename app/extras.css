@@ -543,14 +543,20 @@ html:not(.loaded) .coin, html:not(.loaded) .orbit { animation-play-state: paused
 
 .verify-tabs {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 12px;
   border-bottom: 2px solid var(--line);
   padding-bottom: 20px;
   margin-bottom: 32px;
 }
 
-@media (max-width: 820px) {
+@media (max-width: 1024px) {
+  .verify-tabs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
   .verify-tabs {
     grid-template-columns: 1fr;
   }

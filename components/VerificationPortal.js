@@ -5,7 +5,7 @@ import QRCode from 'qrcode';
 import Image from 'next/image';
 import {
   ShieldCheck, Award, FileCheck, CheckCircle2, AlertCircle, Search,
-  ExternalLink, Download, QrCode, Copy, Check, FileText, Lock, Building, UserCheck, Eye
+  ExternalLink, Download, QrCode, Copy, Check, FileText, Lock, Building, UserCheck, Eye, Receipt
 } from 'lucide-react';
 import { company } from '@/lib/site';
 
@@ -97,6 +97,27 @@ const sampleDocs = {
   },
 };
 
+const sampleBills = {
+  'INV-2026-1042': {
+    billNo: 'INV-2026-1042',
+    from: 'Eaglesight Detective Services Private Limited, Pollachi, Coimbatore',
+    to: 'Apex FinTech Solutions Pvt. Ltd., Chennai',
+    service: 'Web & API Penetration Testing (VAPT) + Executive Risk Summary',
+    date: '18 October 2026',
+    amount: '₹45,000.00 (GST Included)',
+    status: 'PAID & VERIFIED',
+  },
+  'INV-2026-1089': {
+    billNo: 'INV-2026-1089',
+    from: 'Eaglesight Detective Services Private Limited, Pollachi, Coimbatore',
+    to: 'Adv. R. Karthikeyan & Associates, Madurai',
+    service: 'Mobile Forensics & Section 65B Electronic Record Certification',
+    date: '02 November 2026',
+    amount: '₹28,500.00 (GST Included)',
+    status: 'PAID & VERIFIED',
+  },
+};
+
 export default function VerificationPortal({ initialTab = 'membership' }) {
   const [activeTab, setActiveTab] = useState(initialTab);
 
@@ -118,6 +139,11 @@ export default function VerificationPortal({ initialTab = 'membership' }) {
   const [calcHash, setCalcHash] = useState('');
   const [fileName, setFileName] = useState('');
   const [copied, setCopied] = useState(false);
+
+  // Tab 4 state (Bill Verification)
+  const [billQuery, setBillQuery] = useState('INV-2026-1042');
+  const [billResult, setBillResult] = useState(sampleBills['INV-2026-1042']);
+  const [billError, setBillError] = useState('');
 
   const verifyMemberId = async (rawId) => {
     setMemberError('');
@@ -235,6 +261,36 @@ export default function VerificationPortal({ initialTab = 'membership' }) {
     }
   };
 
+  // Tab 4 search
+  const handleBillSearch = async (e) => {
+    e?.preventDefault();
+    setBillError('');
+    const q = billQuery.trim().toUpperCase();
+    if (!q) {
+      setBillError('Please enter a Bill / Invoice Number.');
+      return;
+    }
+    if (sampleBills[q]) {
+      setBillResult(sampleBills[q]);
+      return;
+    }
+    try {
+      const res = await fetch(`/api/verify?bill=${encodeURIComponent(q)}`);
+      if (res.ok) {
+        const json = await res.json();
+        if (json.bill) {
+          setBillResult(json.bill);
+          return;
+        }
+      }
+    } catch (err) {
+      console.warn('Bill verify fetch notice:', err);
+    }
+    setBillResult(null);
+    setBillError(`No registered bill found under "${q}". Please check the bill number or contact headquarters.`);
+  };
+
+
   // Live File Hash Calculator
   const handleFileChange = async (e) => {
     const file = e.target.files?.[0];
@@ -300,6 +356,20 @@ export default function VerificationPortal({ initialTab = 'membership' }) {
           <div className="vtab-text">
             <b>3). Documents Verification</b>
             <small>Forensic Reports & SHA-256 Check</small>
+          </div>
+        </button>
+
+        <button
+          type="button"
+          role="tab"
+          aria-selected={activeTab === 'bill'}
+          className={`verify-tab${activeTab === 'bill' ? ' active' : ''}`}
+          onClick={() => setActiveTab('bill')}
+        >
+          <Receipt className="vtab-icon" />
+          <div className="vtab-text">
+            <b>4). Bill Verification</b>
+            <small>Invoices, From / To & Service Details</small>
           </div>
         </button>
       </div>
@@ -758,6 +828,99 @@ export default function VerificationPortal({ initialTab = 'membership' }) {
             <FileCheck size={15} />
             <span>
               All digital evidence examined by Eaglesight follows strict ISO/IEC standards and is prepared in compliance with Section 65B of the Bharatiya Sakshya Adhiniyam, 2023.
+            </span>
+          </div>
+        </div>
+      )}
+
+      {/* TAB 4: BILL VERIFICATION */}
+      {activeTab === 'bill' && (
+        <div className="verify-content reveal" role="tabpanel">
+          <div className="verify-box-header">
+            <span className="eyebrow">Service 04</span>
+            <h3>Bill &amp; Invoice Verification</h3>
+            <p>
+              Verify official Eaglesight service bills and invoices, including From, To, and the exact cyber security or investigation service provided.
+            </p>
+          </div>
+
+          <form onSubmit={handleBillSearch} className="verify-search-bar">
+            <div className="search-input-wrap">
+              <Search className="search-icon" />
+              <input
+                type="text"
+                placeholder="Enter Bill / Invoice Number (e.g. INV-2026-1042, INV-2026-1089)"
+                value={billQuery}
+                onChange={(e) => setBillQuery(e.target.value)}
+                className="verify-input"
+              />
+            </div>
+            <button type="submit" className="btn btn-navy">Verify Bill</button>
+          </form>
+
+          <div className="verify-chips">
+            <span className="chips-label">Sample bills:</span>
+            {Object.keys(sampleBills).map((bKey) => (
+              <button
+                key={bKey}
+                type="button"
+                className="chip-btn"
+                onClick={() => {
+                  setBillQuery(bKey);
+                  setBillResult(sampleBills[bKey]);
+                  setBillError('');
+                }}
+              >
+                {bKey}
+              </button>
+            ))}
+          </div>
+
+          {billError && (
+            <div className="verify-alert error">
+              <AlertCircle size={18} /> {billError}
+            </div>
+          )}
+
+          {billResult && (
+            <div className="doc-result-card">
+              <div className="doc-head">
+                <div className="doc-head-left">
+                  <span className="doc-icon-box"><Receipt size={22} /></span>
+                  <div>
+                    <h4>Official Service Bill / Invoice</h4>
+                    <small>Bill No: <b>{billResult.billNo}</b></small>
+                  </div>
+                </div>
+                <span className="doc-status-badge"><CheckCircle2 size={14} /> {billResult.status}</span>
+              </div>
+
+              <div className="doc-meta-grid">
+                <div className="doc-meta-item">
+                  <span>From (Service Provider)</span>
+                  <b>{billResult.from}</b>
+                </div>
+                <div className="doc-meta-item">
+                  <span>To (Client / Billed To)</span>
+                  <b>{billResult.to}</b>
+                </div>
+                <div className="doc-meta-item">
+                  <span>Service Provided</span>
+                  <b>{billResult.service}</b>
+                </div>
+                <div className="doc-meta-item">
+                  <span>Bill Date &amp; Amount</span>
+                  <b>{billResult.date} · {billResult.amount}</b>
+                </div>
+              </div>
+            </div>
+          )}
+
+
+          <div className="verify-footnote">
+            <Building size={15} />
+            <span>
+              All official Eaglesight bills and invoices are issued under Eaglesight Detective Services Private Limited (CIN: {company.cin}).
             </span>
           </div>
         </div>

@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import { verifySessionToken } from '@/lib/server-auth';
 import {
   readSubmissionsFromMd,
+  insertSubmission,
   updateSubmissionInMd,
   deleteSubmissionFromMd,
 } from '@/lib/markdown-db';
@@ -35,6 +36,24 @@ export async function GET(request) {
     console.error('Error getting submissions from markdown db:', err);
     return NextResponse.json(
       { error: 'Failed to retrieve submissions.' },
+      { status: 500 }
+    );
+  }
+}
+
+export async function POST(request) {
+  if (!checkAuth(request)) {
+    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  }
+
+  try {
+    const body = await request.json();
+    const entry = await insertSubmission(body);
+    return NextResponse.json({ success: true, submission: entry });
+  } catch (err) {
+    console.error('Error creating submission:', err);
+    return NextResponse.json(
+      { error: 'Failed to create record.' },
       { status: 500 }
     );
   }
