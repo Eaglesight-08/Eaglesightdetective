@@ -3,31 +3,13 @@
 > **Classification**: Confidential / Investigative Privilege  
 > **Storage Mode**: Offline Local Markdown File Database  
 > **Standard**: ISO/IEC 27001:2022 Verified  
-> **Last Synchronized**: Saturday, December 5, 2026 at 1:36:19 PM (UTC)  
-> **Total Records**: 2
+> **Last Synchronized**: Saturday, December 5, 2026 at 1:36:22 PM (UTC)  
+> **Total Records**: 1
 
 ---
 
 <!-- DATA_START
 [
-  {
-    "id": "INV-2026-2005",
-    "billNo": "INV-2026-2005",
-    "date": "2026-11-20T16:45:00.000Z",
-    "billDate": "20 November 2026",
-    "status": "In Progress",
-    "name": "Southern Textiles Exports, Tiruppur",
-    "from": "Eaglesight Detective Services Private Limited, Pollachi, Coimbatore",
-    "to": "Southern Textiles Exports, Tiruppur",
-    "service": "Corporate Fraud & Business Email Compromise (BEC) Investigation",
-    "amount": "₹38,000.00 (GST Included)",
-    "phone": "+91 99440 55667",
-    "email": "finance@southerntextiles.in",
-    "topic": "Bill Verification",
-    "urgency": "Normal",
-    "message": "Bill INV-2026-2005 | From: Eaglesight Detective Services Private Limited | To: Southern Textiles Exports, Tiruppur | Service: BEC Fraud Investigation | Amount: ₹38,000.00",
-    "notes": "50% advance received"
-  },
   {
     "id": "INV-2026-2006",
     "billNo": "INV-2026-2006",
@@ -53,33 +35,13 @@ DATA_END -->
 
 | Ref ID | Date (UTC) | Client Name | Contact | Service Requested | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **INV-2026-2005** | 2026-11-20 | Southern Textiles Exports, Tiruppur | +91 99440 55667 | Bill Verification | `In Progress` |
 | **INV-2026-2006** | 2026-11-23 | Bharathi Institute of Technology, Erode | +91 98422 66778 | Bill Verification | `Resolved` |
 
 ---
 
 ## Detailed Investigation Case Files
 
-### 1. [INV-2026-2005] Southern Textiles Exports, Tiruppur
-
-- **Reference ID**: `INV-2026-2005`
-- **Date Submitted**: 2026-11-20T16:45:00.000Z
-- **Case Status**: **In Progress**
-- **Full Name**: Southern Textiles Exports, Tiruppur
-- **Phone Number**: +91 99440 55667
-- **Email Address**: finance@southerntextiles.in
-- **Service / Topic**: Bill Verification
-- **Urgency**: Normal
-
-#### Client Message / Evidence Brief
-> Bill INV-2026-2005 | From: Eaglesight Detective Services Private Limited | To: Southern Textiles Exports, Tiruppur | Service: BEC Fraud Investigation | Amount: ₹38,000.00
-
-#### Investigator Case Notes
-*50% advance received*
-
----
-
-### 2. [INV-2026-2006] Bharathi Institute of Technology, Erode
+### 1. [INV-2026-2006] Bharathi Institute of Technology, Erode
 
 - **Reference ID**: `INV-2026-2006`
 - **Date Submitted**: 2026-11-23T09:10:00.000Z
