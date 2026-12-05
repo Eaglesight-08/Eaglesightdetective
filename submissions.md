@@ -3,8 +3,8 @@
 > **Classification**: Confidential / Investigative Privilege  
 > **Storage Mode**: Offline Local Markdown File Database  
 > **Standard**: ISO/IEC 27001:2022 Verified  
-> **Last Synchronized**: Saturday, December 5, 2026 at 1:36:12 PM (UTC)  
-> **Total Records**: 5
+> **Last Synchronized**: Saturday, December 5, 2026 at 1:36:14 PM (UTC)  
+> **Total Records**: 4
 
 ---
 
@@ -81,24 +81,6 @@
     "urgency": "Normal",
     "message": "Bill INV-2026-2008 | From: Eaglesight Detective Services Private Limited | To: Meenakshi Jewellery House, Trichy | Service: CCTV Forensic Recovery | Amount: ₹19,500.00",
     "notes": "Hash-verified footage delivered"
-  },
-  {
-    "id": "INV-2026-2009",
-    "billNo": "INV-2026-2009",
-    "date": "2026-12-01T10:45:00.000Z",
-    "billDate": "01 December 2026",
-    "status": "Contacted",
-    "name": "Greenfield Agro Exports, Pollachi",
-    "from": "Eaglesight Detective Services Private Limited, Pollachi, Coimbatore",
-    "to": "Greenfield Agro Exports, Pollachi",
-    "service": "Employee Background Verification & Due Diligence (5 Candidates)",
-    "amount": "₹15,000.00 (GST Included)",
-    "phone": "+91 98430 99001",
-    "email": "hr@greenfieldagro.in",
-    "topic": "Bill Verification",
-    "urgency": "Normal",
-    "message": "Bill INV-2026-2009 | From: Eaglesight Detective Services Private Limited | To: Greenfield Agro Exports, Pollachi | Service: Employee Background Verification | Amount: ₹15,000.00",
-    "notes": "Invoice sent to HR"
   }
 ]
 DATA_END -->
@@ -111,7 +93,6 @@ DATA_END -->
 | **INV-2026-2006** | 2026-11-23 | Bharathi Institute of Technology, Erode | +91 98422 66778 | Bill Verification | `Resolved` |
 | **INV-2026-2007** | 2026-11-26 | Vanguard Logistics India Pvt. Ltd., Bengaluru | +91 99001 77889 | Bill Verification | `Resolved` |
 | **INV-2026-2008** | 2026-11-29 | Meenakshi Jewellery House, Trichy | +91 94421 88990 | Bill Verification | `Resolved` |
-| **INV-2026-2009** | 2026-12-01 | Greenfield Agro Exports, Pollachi | +91 98430 99001 | Bill Verification | `Contacted` |
 
 ---
 
@@ -190,25 +171,6 @@ DATA_END -->
 
 #### Investigator Case Notes
 *Hash-verified footage delivered*
-
----
-
-### 5. [INV-2026-2009] Greenfield Agro Exports, Pollachi
-
-- **Reference ID**: `INV-2026-2009`
-- **Date Submitted**: 2026-12-01T10:45:00.000Z
-- **Case Status**: **Contacted**
-- **Full Name**: Greenfield Agro Exports, Pollachi
-- **Phone Number**: +91 98430 99001
-- **Email Address**: hr@greenfieldagro.in
-- **Service / Topic**: Bill Verification
-- **Urgency**: Normal
-
-#### Client Message / Evidence Brief
-> Bill INV-2026-2009 | From: Eaglesight Detective Services Private Limited | To: Greenfield Agro Exports, Pollachi | Service: Employee Background Verification | Amount: ₹15,000.00
-
-#### Investigator Case Notes
-*Invoice sent to HR*
 
 ---
 
