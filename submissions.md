@@ -3,8 +3,8 @@
 > **Classification**: Confidential / Investigative Privilege  
 > **Storage Mode**: Offline Local Markdown File Database  
 > **Standard**: ISO/IEC 27001:2022 Verified  
-> **Last Synchronized**: Saturday, December 5, 2026 at 1:35:31 PM (UTC)  
-> **Total Records**: 12
+> **Last Synchronized**: Saturday, December 5, 2026 at 1:35:35 PM (UTC)  
+> **Total Records**: 11
 
 ---
 
@@ -201,18 +201,6 @@
     "urgency": "Normal",
     "message": "dsdsd",
     "notes": ""
-  },
-  {
-    "id": "ENQ-2026-4167",
-    "date": "2026-11-05T07:50:29.455Z",
-    "status": "New",
-    "name": "asdas",
-    "phone": "dasd",
-    "email": "DDDDDnDisDhDDD04@gmail.com",
-    "topic": "Membership ID card verification",
-    "urgency": "Normal",
-    "message": "dsd",
-    "notes": ""
   }
 ]
 DATA_END -->
@@ -232,7 +220,6 @@ DATA_END -->
 | **INV-2026-2009** | 2026-12-01 | Greenfield Agro Exports, Pollachi | +91 98430 99001 | Bill Verification | `Contacted` |
 | **INV-2026-2010** | 2026-12-03 | Nexus Digital Payments, Hyderabad | +91 98490 10203 | Bill Verification | `Resolved` |
 | **ENQ-2026-2196** | 2026-12-05 | dsdsd | +31659696161 | Digital forensics & evidence recovery | `New` |
-| **ENQ-2026-4167** | 2026-11-05 | asdas | dasd | Membership ID card verification | `New` |
 
 ---
 
@@ -441,22 +428,6 @@ DATA_END -->
 
 #### Client Message / Evidence Brief
 > dsdsd
-
----
-
-### 12. [ENQ-2026-4167] asdas
-
-- **Reference ID**: `ENQ-2026-4167`
-- **Date Submitted**: 2026-11-05T07:50:29.455Z
-- **Case Status**: **New**
-- **Full Name**: asdas
-- **Phone Number**: dasd
-- **Email Address**: DDDDDnDisDhDDD04@gmail.com
-- **Service / Topic**: Membership ID card verification
-- **Urgency**: Normal
-
-#### Client Message / Evidence Brief
-> dsd
 
 ---
 
