@@ -3,8 +3,8 @@
 > **Classification**: Confidential / Investigative Privilege  
 > **Storage Mode**: Offline Local Markdown File Database  
 > **Standard**: ISO/IEC 27001:2022 Verified  
-> **Last Synchronized**: Saturday, December 5, 2026 at 1:36:07 PM (UTC)  
-> **Total Records**: 6
+> **Last Synchronized**: Saturday, December 5, 2026 at 1:36:12 PM (UTC)  
+> **Total Records**: 5
 
 ---
 
@@ -99,24 +99,6 @@
     "urgency": "Normal",
     "message": "Bill INV-2026-2009 | From: Eaglesight Detective Services Private Limited | To: Greenfield Agro Exports, Pollachi | Service: Employee Background Verification | Amount: ₹15,000.00",
     "notes": "Invoice sent to HR"
-  },
-  {
-    "id": "INV-2026-2010",
-    "billNo": "INV-2026-2010",
-    "date": "2026-12-03T12:00:00.000Z",
-    "billDate": "03 December 2026",
-    "status": "Resolved",
-    "name": "Nexus Digital Payments, Hyderabad",
-    "from": "Eaglesight Detective Services Private Limited, Pollachi, Coimbatore",
-    "to": "Nexus Digital Payments, Hyderabad",
-    "service": "Cryptocurrency Tracing & Cyber Fraud Intelligence Report",
-    "amount": "₹75,000.00 (GST Included)",
-    "phone": "+91 98490 10203",
-    "email": "compliance@nexuspayments.in",
-    "topic": "Bill Verification",
-    "urgency": "Normal",
-    "message": "Bill INV-2026-2010 | From: Eaglesight Detective Services Private Limited | To: Nexus Digital Payments, Hyderabad | Service: Cryptocurrency Tracing & Fraud Report | Amount: ₹75,000.00",
-    "notes": "Settled in full"
   }
 ]
 DATA_END -->
@@ -130,7 +112,6 @@ DATA_END -->
 | **INV-2026-2007** | 2026-11-26 | Vanguard Logistics India Pvt. Ltd., Bengaluru | +91 99001 77889 | Bill Verification | `Resolved` |
 | **INV-2026-2008** | 2026-11-29 | Meenakshi Jewellery House, Trichy | +91 94421 88990 | Bill Verification | `Resolved` |
 | **INV-2026-2009** | 2026-12-01 | Greenfield Agro Exports, Pollachi | +91 98430 99001 | Bill Verification | `Contacted` |
-| **INV-2026-2010** | 2026-12-03 | Nexus Digital Payments, Hyderabad | +91 98490 10203 | Bill Verification | `Resolved` |
 
 ---
 
@@ -228,25 +209,6 @@ DATA_END -->
 
 #### Investigator Case Notes
 *Invoice sent to HR*
-
----
-
-### 6. [INV-2026-2010] Nexus Digital Payments, Hyderabad
-
-- **Reference ID**: `INV-2026-2010`
-- **Date Submitted**: 2026-12-03T12:00:00.000Z
-- **Case Status**: **Resolved**
-- **Full Name**: Nexus Digital Payments, Hyderabad
-- **Phone Number**: +91 98490 10203
-- **Email Address**: compliance@nexuspayments.in
-- **Service / Topic**: Bill Verification
-- **Urgency**: Normal
-
-#### Client Message / Evidence Brief
-> Bill INV-2026-2010 | From: Eaglesight Detective Services Private Limited | To: Nexus Digital Payments, Hyderabad | Service: Cryptocurrency Tracing & Fraud Report | Amount: ₹75,000.00
-
-#### Investigator Case Notes
-*Settled in full*
 
 ---
 
