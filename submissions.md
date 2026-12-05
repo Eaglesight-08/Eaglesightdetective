@@ -3,8 +3,8 @@
 > **Classification**: Confidential / Investigative Privilege  
 > **Storage Mode**: Offline Local Markdown File Database  
 > **Standard**: ISO/IEC 27001:2022 Verified  
-> **Last Synchronized**: Saturday, December 5, 2026 at 1:36:17 PM (UTC)  
-> **Total Records**: 3
+> **Last Synchronized**: Saturday, December 5, 2026 at 1:36:19 PM (UTC)  
+> **Total Records**: 2
 
 ---
 
@@ -45,24 +45,6 @@
     "urgency": "Normal",
     "message": "Bill INV-2026-2006 | From: Eaglesight Detective Services Private Limited | To: Bharathi Institute of Technology, Erode | Service: Cyber Security Workshop | Amount: ₹22,000.00",
     "notes": "Full payment cleared"
-  },
-  {
-    "id": "INV-2026-2007",
-    "billNo": "INV-2026-2007",
-    "date": "2026-11-26T13:30:00.000Z",
-    "billDate": "26 November 2026",
-    "status": "Resolved",
-    "name": "Vanguard Logistics India Pvt. Ltd., Bengaluru",
-    "from": "Eaglesight Detective Services Private Limited, Pollachi, Coimbatore",
-    "to": "Vanguard Logistics India Pvt. Ltd., Bengaluru",
-    "service": "Cloud Security Audit (AWS & Azure IAM Hardening)",
-    "amount": "₹48,000.00 (GST Included)",
-    "phone": "+91 99001 77889",
-    "email": "cloudops@vanguardlogistics.in",
-    "topic": "Bill Verification",
-    "urgency": "Normal",
-    "message": "Bill INV-2026-2007 | From: Eaglesight Detective Services Private Limited | To: Vanguard Logistics India Pvt. Ltd., Bengaluru | Service: Cloud Security Audit | Amount: ₹48,000.00",
-    "notes": "Audit report & invoice verified"
   }
 ]
 DATA_END -->
@@ -73,7 +55,6 @@ DATA_END -->
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **INV-2026-2005** | 2026-11-20 | Southern Textiles Exports, Tiruppur | +91 99440 55667 | Bill Verification | `In Progress` |
 | **INV-2026-2006** | 2026-11-23 | Bharathi Institute of Technology, Erode | +91 98422 66778 | Bill Verification | `Resolved` |
-| **INV-2026-2007** | 2026-11-26 | Vanguard Logistics India Pvt. Ltd., Bengaluru | +91 99001 77889 | Bill Verification | `Resolved` |
 
 ---
 
@@ -114,25 +95,6 @@ DATA_END -->
 
 #### Investigator Case Notes
 *Full payment cleared*
-
----
-
-### 3. [INV-2026-2007] Vanguard Logistics India Pvt. Ltd., Bengaluru
-
-- **Reference ID**: `INV-2026-2007`
-- **Date Submitted**: 2026-11-26T13:30:00.000Z
-- **Case Status**: **Resolved**
-- **Full Name**: Vanguard Logistics India Pvt. Ltd., Bengaluru
-- **Phone Number**: +91 99001 77889
-- **Email Address**: cloudops@vanguardlogistics.in
-- **Service / Topic**: Bill Verification
-- **Urgency**: Normal
-
-#### Client Message / Evidence Brief
-> Bill INV-2026-2007 | From: Eaglesight Detective Services Private Limited | To: Vanguard Logistics India Pvt. Ltd., Bengaluru | Service: Cloud Security Audit | Amount: ₹48,000.00
-
-#### Investigator Case Notes
-*Audit report & invoice verified*
 
 ---
 
