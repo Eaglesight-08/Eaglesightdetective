@@ -3,31 +3,13 @@
 > **Classification**: Confidential / Investigative Privilege  
 > **Storage Mode**: Offline Local Markdown File Database  
 > **Standard**: ISO/IEC 27001:2022 Verified  
-> **Last Synchronized**: Saturday, December 5, 2026 at 1:36:04 PM (UTC)  
-> **Total Records**: 7
+> **Last Synchronized**: Saturday, December 5, 2026 at 1:36:07 PM (UTC)  
+> **Total Records**: 6
 
 ---
 
 <!-- DATA_START
 [
-  {
-    "id": "INV-2026-2004",
-    "billNo": "INV-2026-2004",
-    "date": "2026-11-18T10:00:00.000Z",
-    "billDate": "18 November 2026",
-    "status": "Resolved",
-    "name": "Sri Lakshmi Medical Centre, Pollachi",
-    "from": "Eaglesight Detective Services Private Limited, Pollachi, Coimbatore",
-    "to": "Sri Lakshmi Medical Centre, Pollachi",
-    "service": "Ransomware Incident Response & Server Hardening",
-    "amount": "₹55,000.00 (GST Included)",
-    "phone": "+91 97890 44556",
-    "email": "it@srilakshmimedical.org",
-    "topic": "Bill Verification",
-    "urgency": "Urgent",
-    "message": "Bill INV-2026-2004 | From: Eaglesight Detective Services Private Limited | To: Sri Lakshmi Medical Centre, Pollachi | Service: Ransomware Incident Response | Amount: ₹55,000.00",
-    "notes": "24/7 emergency response settled"
-  },
   {
     "id": "INV-2026-2005",
     "billNo": "INV-2026-2005",
@@ -143,7 +125,6 @@ DATA_END -->
 
 | Ref ID | Date (UTC) | Client Name | Contact | Service Requested | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **INV-2026-2004** | 2026-11-18 | Sri Lakshmi Medical Centre, Pollachi | +91 97890 44556 | Bill Verification | `Resolved` |
 | **INV-2026-2005** | 2026-11-20 | Southern Textiles Exports, Tiruppur | +91 99440 55667 | Bill Verification | `In Progress` |
 | **INV-2026-2006** | 2026-11-23 | Bharathi Institute of Technology, Erode | +91 98422 66778 | Bill Verification | `Resolved` |
 | **INV-2026-2007** | 2026-11-26 | Vanguard Logistics India Pvt. Ltd., Bengaluru | +91 99001 77889 | Bill Verification | `Resolved` |
@@ -155,26 +136,7 @@ DATA_END -->
 
 ## Detailed Investigation Case Files
 
-### 1. [INV-2026-2004] Sri Lakshmi Medical Centre, Pollachi
-
-- **Reference ID**: `INV-2026-2004`
-- **Date Submitted**: 2026-11-18T10:00:00.000Z
-- **Case Status**: **Resolved**
-- **Full Name**: Sri Lakshmi Medical Centre, Pollachi
-- **Phone Number**: +91 97890 44556
-- **Email Address**: it@srilakshmimedical.org
-- **Service / Topic**: Bill Verification
-- **Urgency**: Urgent
-
-#### Client Message / Evidence Brief
-> Bill INV-2026-2004 | From: Eaglesight Detective Services Private Limited | To: Sri Lakshmi Medical Centre, Pollachi | Service: Ransomware Incident Response | Amount: ₹55,000.00
-
-#### Investigator Case Notes
-*24/7 emergency response settled*
-
----
-
-### 2. [INV-2026-2005] Southern Textiles Exports, Tiruppur
+### 1. [INV-2026-2005] Southern Textiles Exports, Tiruppur
 
 - **Reference ID**: `INV-2026-2005`
 - **Date Submitted**: 2026-11-20T16:45:00.000Z
@@ -193,7 +155,7 @@ DATA_END -->
 
 ---
 
-### 3. [INV-2026-2006] Bharathi Institute of Technology, Erode
+### 2. [INV-2026-2006] Bharathi Institute of Technology, Erode
 
 - **Reference ID**: `INV-2026-2006`
 - **Date Submitted**: 2026-11-23T09:10:00.000Z
@@ -212,7 +174,7 @@ DATA_END -->
 
 ---
 
-### 4. [INV-2026-2007] Vanguard Logistics India Pvt. Ltd., Bengaluru
+### 3. [INV-2026-2007] Vanguard Logistics India Pvt. Ltd., Bengaluru
 
 - **Reference ID**: `INV-2026-2007`
 - **Date Submitted**: 2026-11-26T13:30:00.000Z
@@ -231,7 +193,7 @@ DATA_END -->
 
 ---
 
-### 5. [INV-2026-2008] Meenakshi Jewellery House, Trichy
+### 4. [INV-2026-2008] Meenakshi Jewellery House, Trichy
 
 - **Reference ID**: `INV-2026-2008`
 - **Date Submitted**: 2026-11-29T15:00:00.000Z
@@ -250,7 +212,7 @@ DATA_END -->
 
 ---
 
-### 6. [INV-2026-2009] Greenfield Agro Exports, Pollachi
+### 5. [INV-2026-2009] Greenfield Agro Exports, Pollachi
 
 - **Reference ID**: `INV-2026-2009`
 - **Date Submitted**: 2026-12-01T10:45:00.000Z
@@ -269,7 +231,7 @@ DATA_END -->
 
 ---
 
-### 7. [INV-2026-2010] Nexus Digital Payments, Hyderabad
+### 6. [INV-2026-2010] Nexus Digital Payments, Hyderabad
 
 - **Reference ID**: `INV-2026-2010`
 - **Date Submitted**: 2026-12-03T12:00:00.000Z
