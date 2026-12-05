@@ -3,8 +3,8 @@
 > **Classification**: Confidential / Investigative Privilege  
 > **Storage Mode**: Offline Local Markdown File Database  
 > **Standard**: ISO/IEC 27001:2022 Verified  
-> **Last Synchronized**: Saturday, December 5, 2026 at 1:36:14 PM (UTC)  
-> **Total Records**: 4
+> **Last Synchronized**: Saturday, December 5, 2026 at 1:36:17 PM (UTC)  
+> **Total Records**: 3
 
 ---
 
@@ -63,24 +63,6 @@
     "urgency": "Normal",
     "message": "Bill INV-2026-2007 | From: Eaglesight Detective Services Private Limited | To: Vanguard Logistics India Pvt. Ltd., Bengaluru | Service: Cloud Security Audit | Amount: ₹48,000.00",
     "notes": "Audit report & invoice verified"
-  },
-  {
-    "id": "INV-2026-2008",
-    "billNo": "INV-2026-2008",
-    "date": "2026-11-29T15:00:00.000Z",
-    "billDate": "29 November 2026",
-    "status": "Resolved",
-    "name": "Meenakshi Jewellery House, Trichy",
-    "from": "Eaglesight Detective Services Private Limited, Pollachi, Coimbatore",
-    "to": "Meenakshi Jewellery House, Trichy",
-    "service": "CCTV & DVR Forensic Footage Recovery & Authentication",
-    "amount": "₹19,500.00 (GST Included)",
-    "phone": "+91 94421 88990",
-    "email": "accounts@meenakshijewels.in",
-    "topic": "Bill Verification",
-    "urgency": "Normal",
-    "message": "Bill INV-2026-2008 | From: Eaglesight Detective Services Private Limited | To: Meenakshi Jewellery House, Trichy | Service: CCTV Forensic Recovery | Amount: ₹19,500.00",
-    "notes": "Hash-verified footage delivered"
   }
 ]
 DATA_END -->
@@ -92,7 +74,6 @@ DATA_END -->
 | **INV-2026-2005** | 2026-11-20 | Southern Textiles Exports, Tiruppur | +91 99440 55667 | Bill Verification | `In Progress` |
 | **INV-2026-2006** | 2026-11-23 | Bharathi Institute of Technology, Erode | +91 98422 66778 | Bill Verification | `Resolved` |
 | **INV-2026-2007** | 2026-11-26 | Vanguard Logistics India Pvt. Ltd., Bengaluru | +91 99001 77889 | Bill Verification | `Resolved` |
-| **INV-2026-2008** | 2026-11-29 | Meenakshi Jewellery House, Trichy | +91 94421 88990 | Bill Verification | `Resolved` |
 
 ---
 
@@ -152,25 +133,6 @@ DATA_END -->
 
 #### Investigator Case Notes
 *Audit report & invoice verified*
-
----
-
-### 4. [INV-2026-2008] Meenakshi Jewellery House, Trichy
-
-- **Reference ID**: `INV-2026-2008`
-- **Date Submitted**: 2026-11-29T15:00:00.000Z
-- **Case Status**: **Resolved**
-- **Full Name**: Meenakshi Jewellery House, Trichy
-- **Phone Number**: +91 94421 88990
-- **Email Address**: accounts@meenakshijewels.in
-- **Service / Topic**: Bill Verification
-- **Urgency**: Normal
-
-#### Client Message / Evidence Brief
-> Bill INV-2026-2008 | From: Eaglesight Detective Services Private Limited | To: Meenakshi Jewellery House, Trichy | Service: CCTV Forensic Recovery | Amount: ₹19,500.00
-
-#### Investigator Case Notes
-*Hash-verified footage delivered*
 
 ---
 
