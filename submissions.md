@@ -3,31 +3,13 @@
 > **Classification**: Confidential / Investigative Privilege  
 > **Storage Mode**: Offline Local Markdown File Database  
 > **Standard**: ISO/IEC 27001:2022 Verified  
-> **Last Synchronized**: Saturday, December 5, 2026 at 1:36:00 PM (UTC)  
-> **Total Records**: 9
+> **Last Synchronized**: Saturday, December 5, 2026 at 1:36:02 PM (UTC)  
+> **Total Records**: 8
 
 ---
 
 <!-- DATA_START
 [
-  {
-    "id": "INV-2026-2002",
-    "billNo": "INV-2026-2002",
-    "date": "2026-11-12T11:15:00.000Z",
-    "billDate": "12 November 2026",
-    "status": "Resolved",
-    "name": "Adv. R. Karthikeyan & Associates, Madurai",
-    "from": "Eaglesight Detective Services Private Limited, Pollachi, Coimbatore",
-    "to": "Adv. R. Karthikeyan & Associates, Madurai",
-    "service": "Mobile Forensics & Section 65B Electronic Record Certification",
-    "amount": "₹28,500.00 (GST Included)",
-    "phone": "+91 94431 22334",
-    "email": "karthik.law@madurai.in",
-    "topic": "Bill Verification",
-    "urgency": "Normal",
-    "message": "Bill INV-2026-2002 | From: Eaglesight Detective Services Private Limited | To: Adv. R. Karthikeyan & Associates, Madurai | Service: Mobile Forensics & Section 65B Certification | Amount: ₹28,500.00",
-    "notes": "Court-ready certificate delivered"
-  },
   {
     "id": "INV-2026-2003",
     "billNo": "INV-2026-2003",
@@ -179,7 +161,6 @@ DATA_END -->
 
 | Ref ID | Date (UTC) | Client Name | Contact | Service Requested | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **INV-2026-2002** | 2026-11-12 | Adv. R. Karthikeyan & Associates, Madurai | +91 94431 22334 | Bill Verification | `Resolved` |
 | **INV-2026-2003** | 2026-11-15 | Kovai Precision Manufacturing Ltd., Coimbatore | +91 98940 33445 | Bill Verification | `Resolved` |
 | **INV-2026-2004** | 2026-11-18 | Sri Lakshmi Medical Centre, Pollachi | +91 97890 44556 | Bill Verification | `Resolved` |
 | **INV-2026-2005** | 2026-11-20 | Southern Textiles Exports, Tiruppur | +91 99440 55667 | Bill Verification | `In Progress` |
@@ -193,26 +174,7 @@ DATA_END -->
 
 ## Detailed Investigation Case Files
 
-### 1. [INV-2026-2002] Adv. R. Karthikeyan & Associates, Madurai
-
-- **Reference ID**: `INV-2026-2002`
-- **Date Submitted**: 2026-11-12T11:15:00.000Z
-- **Case Status**: **Resolved**
-- **Full Name**: Adv. R. Karthikeyan & Associates, Madurai
-- **Phone Number**: +91 94431 22334
-- **Email Address**: karthik.law@madurai.in
-- **Service / Topic**: Bill Verification
-- **Urgency**: Normal
-
-#### Client Message / Evidence Brief
-> Bill INV-2026-2002 | From: Eaglesight Detective Services Private Limited | To: Adv. R. Karthikeyan & Associates, Madurai | Service: Mobile Forensics & Section 65B Certification | Amount: ₹28,500.00
-
-#### Investigator Case Notes
-*Court-ready certificate delivered*
-
----
-
-### 2. [INV-2026-2003] Kovai Precision Manufacturing Ltd., Coimbatore
+### 1. [INV-2026-2003] Kovai Precision Manufacturing Ltd., Coimbatore
 
 - **Reference ID**: `INV-2026-2003`
 - **Date Submitted**: 2026-11-15T14:20:00.000Z
@@ -231,7 +193,7 @@ DATA_END -->
 
 ---
 
-### 3. [INV-2026-2004] Sri Lakshmi Medical Centre, Pollachi
+### 2. [INV-2026-2004] Sri Lakshmi Medical Centre, Pollachi
 
 - **Reference ID**: `INV-2026-2004`
 - **Date Submitted**: 2026-11-18T10:00:00.000Z
@@ -250,7 +212,7 @@ DATA_END -->
 
 ---
 
-### 4. [INV-2026-2005] Southern Textiles Exports, Tiruppur
+### 3. [INV-2026-2005] Southern Textiles Exports, Tiruppur
 
 - **Reference ID**: `INV-2026-2005`
 - **Date Submitted**: 2026-11-20T16:45:00.000Z
@@ -269,7 +231,7 @@ DATA_END -->
 
 ---
 
-### 5. [INV-2026-2006] Bharathi Institute of Technology, Erode
+### 4. [INV-2026-2006] Bharathi Institute of Technology, Erode
 
 - **Reference ID**: `INV-2026-2006`
 - **Date Submitted**: 2026-11-23T09:10:00.000Z
@@ -288,7 +250,7 @@ DATA_END -->
 
 ---
 
-### 6. [INV-2026-2007] Vanguard Logistics India Pvt. Ltd., Bengaluru
+### 5. [INV-2026-2007] Vanguard Logistics India Pvt. Ltd., Bengaluru
 
 - **Reference ID**: `INV-2026-2007`
 - **Date Submitted**: 2026-11-26T13:30:00.000Z
@@ -307,7 +269,7 @@ DATA_END -->
 
 ---
 
-### 7. [INV-2026-2008] Meenakshi Jewellery House, Trichy
+### 6. [INV-2026-2008] Meenakshi Jewellery House, Trichy
 
 - **Reference ID**: `INV-2026-2008`
 - **Date Submitted**: 2026-11-29T15:00:00.000Z
@@ -326,7 +288,7 @@ DATA_END -->
 
 ---
 
-### 8. [INV-2026-2009] Greenfield Agro Exports, Pollachi
+### 7. [INV-2026-2009] Greenfield Agro Exports, Pollachi
 
 - **Reference ID**: `INV-2026-2009`
 - **Date Submitted**: 2026-12-01T10:45:00.000Z
@@ -345,7 +307,7 @@ DATA_END -->
 
 ---
 
-### 9. [INV-2026-2010] Nexus Digital Payments, Hyderabad
+### 8. [INV-2026-2010] Nexus Digital Payments, Hyderabad
 
 - **Reference ID**: `INV-2026-2010`
 - **Date Submitted**: 2026-12-03T12:00:00.000Z
