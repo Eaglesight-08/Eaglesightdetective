@@ -3,8 +3,8 @@
 > **Classification**: Confidential / Investigative Privilege  
 > **Storage Mode**: Offline Local Markdown File Database  
 > **Standard**: ISO/IEC 27001:2022 Verified  
-> **Last Synchronized**: Saturday, December 5, 2026 at 1:35:35 PM (UTC)  
-> **Total Records**: 11
+> **Last Synchronized**: Saturday, December 5, 2026 at 1:35:39 PM (UTC)  
+> **Total Records**: 10
 
 ---
 
@@ -189,18 +189,6 @@
     "urgency": "Normal",
     "message": "Bill INV-2026-2010 | From: Eaglesight Detective Services Private Limited | To: Nexus Digital Payments, Hyderabad | Service: Cryptocurrency Tracing & Fraud Report | Amount: ₹75,000.00",
     "notes": "Settled in full"
-  },
-  {
-    "id": "ENQ-2026-2196",
-    "date": "2026-12-05T04:58:38.830Z",
-    "status": "New",
-    "name": "dsdsd",
-    "phone": "+31659696161",
-    "email": "dsdsdssds@gmail.com",
-    "topic": "Digital forensics & evidence recovery",
-    "urgency": "Normal",
-    "message": "dsdsd",
-    "notes": ""
   }
 ]
 DATA_END -->
@@ -219,7 +207,6 @@ DATA_END -->
 | **INV-2026-2008** | 2026-11-29 | Meenakshi Jewellery House, Trichy | +91 94421 88990 | Bill Verification | `Resolved` |
 | **INV-2026-2009** | 2026-12-01 | Greenfield Agro Exports, Pollachi | +91 98430 99001 | Bill Verification | `Contacted` |
 | **INV-2026-2010** | 2026-12-03 | Nexus Digital Payments, Hyderabad | +91 98490 10203 | Bill Verification | `Resolved` |
-| **ENQ-2026-2196** | 2026-12-05 | dsdsd | +31659696161 | Digital forensics & evidence recovery | `New` |
 
 ---
 
@@ -412,22 +399,6 @@ DATA_END -->
 
 #### Investigator Case Notes
 *Settled in full*
-
----
-
-### 11. [ENQ-2026-2196] dsdsd
-
-- **Reference ID**: `ENQ-2026-2196`
-- **Date Submitted**: 2026-12-05T04:58:38.830Z
-- **Case Status**: **New**
-- **Full Name**: dsdsd
-- **Phone Number**: +31659696161
-- **Email Address**: dsdsdssds@gmail.com
-- **Service / Topic**: Digital forensics & evidence recovery
-- **Urgency**: Normal
-
-#### Client Message / Evidence Brief
-> dsdsd
 
 ---
 
