@@ -3,13 +3,31 @@
 > **Classification**: Confidential / Investigative Privilege  
 > **Storage Mode**: Offline Local Markdown File Database  
 > **Standard**: ISO/IEC 27001:2022 Verified  
-> **Last Synchronized**: Sunday, December 6, 2026 at 2:58:59 PM (UTC)  
-> **Total Records**: 1
+> **Last Synchronized**: Sunday, December 6, 2026 at 3:01:33 PM (UTC)  
+> **Total Records**: 2
 
 ---
 
 <!-- DATA_START
 [
+  {
+    "id": "ENQ-2026-8978",
+    "date": "2026-12-06T15:01:32.192Z",
+    "status": "New",
+    "name": "xxxx,9865XXXX781,Madurai",
+    "phone": "",
+    "email": "",
+    "topic": "Bill Verification",
+    "urgency": "Normal",
+    "message": "Bill ESDS/INV/003 | From: Eaglesight Detective Services Private Limited, Pollachi, Coimbatore | To: xxxx,9865XXXX781,Madurai | Service: 65B Certificate | Date: 09/11/2026 | Amount: 15000",
+    "notes": "",
+    "billNo": "ESDS/INV/003",
+    "from": "Eaglesight Detective Services Private Limited, Pollachi, Coimbatore",
+    "to": "xxxx,9865XXXX781,Madurai",
+    "service": "65B Certificate",
+    "billDate": "09/11/2026",
+    "amount": "15000"
+  },
   {
     "id": "ENQ-2026-3567",
     "date": "2026-12-06T14:58:51.865Z",
@@ -35,13 +53,30 @@ DATA_END -->
 
 | Ref ID | Date (UTC) | Client Name | Contact | Service Requested | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **ENQ-2026-8978** | 2026-12-06 | xxxx,9865XXXX781,Madurai | N/A | Bill Verification | `New` |
 | **ENQ-2026-3567** | 2026-12-06 | Madhavan,Thanjavur, Tamil Nadu - 613004 | N/A | Bill Verification | `Resolved` |
 
 ---
 
 ## Detailed Investigation Case Files
 
-### 1. [ENQ-2026-3567] Madhavan,Thanjavur, Tamil Nadu - 613004
+### 1. [ENQ-2026-8978] xxxx,9865XXXX781,Madurai
+
+- **Reference ID**: `ENQ-2026-8978`
+- **Date Submitted**: 2026-12-06T15:01:32.192Z
+- **Case Status**: **New**
+- **Full Name**: xxxx,9865XXXX781,Madurai
+- **Phone Number**: Not provided
+- **Email Address**: Not provided
+- **Service / Topic**: Bill Verification
+- **Urgency**: Normal
+
+#### Client Message / Evidence Brief
+> Bill ESDS/INV/003 | From: Eaglesight Detective Services Private Limited, Pollachi, Coimbatore | To: xxxx,9865XXXX781,Madurai | Service: 65B Certificate | Date: 09/11/2026 | Amount: 15000
+
+---
+
+### 2. [ENQ-2026-3567] Madhavan,Thanjavur, Tamil Nadu - 613004
 
 - **Reference ID**: `ENQ-2026-3567`
 - **Date Submitted**: 2026-12-06T14:58:51.865Z
