@@ -3,13 +3,25 @@
 > **Classification**: Confidential / Investigative Privilege  
 > **Storage Mode**: Offline Local Markdown File Database  
 > **Standard**: ISO/IEC 27001:2022 Verified  
-> **Last Synchronized**: Saturday, December 12, 2026 at 6:11:06 AM (UTC)  
-> **Total Records**: 3
+> **Last Synchronized**: Wednesday, December 16, 2026 at 3:38:09 AM (UTC)  
+> **Total Records**: 4
 
 ---
 
 <!-- DATA_START
 [
+  {
+    "id": "ENQ-2026-5241",
+    "date": "2026-12-16T03:38:07.806Z",
+    "status": "New",
+    "name": "Neel Pandya",
+    "phone": "9558400517",
+    "email": "pandyaneeel2004@gmail.com",
+    "topic": "Digital Forensic Analyst",
+    "urgency": "Normal",
+    "message": "I am a B.Tech graduate specializing in Cybersecurity, with internship experience at the State Cyber Crime Cell, CID Gandhinagar, and currently working as a Threat Intelligence Intern at DRONA Cybersolutions. I have an interest in digital forensics, cybercrime investigations, OSINT, and digital evidence analysis. I am familiar with forensic tools such as Autopsy, Cellebrite UFED, and Logicube Falcon, along with experience in threat monitoring and intelligence reporting. I am eager to contribute to Eaglesight Detective Services while developing my practical skills in computer and mobile forensics, evidence handling, and cyber investigations.",
+    "notes": ""
+  },
   {
     "id": "ENQ-2026-8327",
     "date": "2026-12-09T03:36:55.862Z",
@@ -65,6 +77,7 @@ DATA_END -->
 
 | Ref ID | Date (UTC) | Client Name | Contact | Service Requested | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| **ENQ-2026-5241** | 2026-12-16 | Neel Pandya | 9558400517 | Digital Forensic Analyst | `New` |
 | **ENQ-2026-8327** | 2026-12-09 | Aswathy Ram | 7540057303 | Digital Forensic Analyst | `New` |
 | **ENQ-2026-8978** | 2026-12-06 | xxxx,9865XXXX781,Madurai | N/A | Bill Verification | `Resolved` |
 | **ENQ-2026-3567** | 2026-12-06 | Madhavan,Thanjavur, Tamil Nadu - 613004 | N/A | Bill Verification | `In Progress` |
@@ -73,7 +86,23 @@ DATA_END -->
 
 ## Detailed Investigation Case Files
 
-### 1. [ENQ-2026-8327] Aswathy Ram
+### 1. [ENQ-2026-5241] Neel Pandya
+
+- **Reference ID**: `ENQ-2026-5241`
+- **Date Submitted**: 2026-12-16T03:38:07.806Z
+- **Case Status**: **New**
+- **Full Name**: Neel Pandya
+- **Phone Number**: 9558400517
+- **Email Address**: pandyaneeel2004@gmail.com
+- **Service / Topic**: Digital Forensic Analyst
+- **Urgency**: Normal
+
+#### Client Message / Evidence Brief
+> I am a B.Tech graduate specializing in Cybersecurity, with internship experience at the State Cyber Crime Cell, CID Gandhinagar, and currently working as a Threat Intelligence Intern at DRONA Cybersolutions. I have an interest in digital forensics, cybercrime investigations, OSINT, and digital evidence analysis. I am familiar with forensic tools such as Autopsy, Cellebrite UFED, and Logicube Falcon, along with experience in threat monitoring and intelligence reporting. I am eager to contribute to Eaglesight Detective Services while developing my practical skills in computer and mobile forensics, evidence handling, and cyber investigations.
+
+---
+
+### 2. [ENQ-2026-8327] Aswathy Ram
 
 - **Reference ID**: `ENQ-2026-8327`
 - **Date Submitted**: 2026-12-09T03:36:55.862Z
@@ -115,7 +144,7 @@ DATA_END -->
 
 ---
 
-### 2. [ENQ-2026-8978] xxxx,9865XXXX781,Madurai
+### 3. [ENQ-2026-8978] xxxx,9865XXXX781,Madurai
 
 - **Reference ID**: `ENQ-2026-8978`
 - **Date Submitted**: 2026-12-06T15:01:32.192Z
@@ -131,7 +160,7 @@ DATA_END -->
 
 ---
 
-### 3. [ENQ-2026-3567] Madhavan,Thanjavur, Tamil Nadu - 613004
+### 4. [ENQ-2026-3567] Madhavan,Thanjavur, Tamil Nadu - 613004
 
 - **Reference ID**: `ENQ-2026-3567`
 - **Date Submitted**: 2026-12-06T14:58:51.865Z
